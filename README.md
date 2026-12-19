@@ -4,7 +4,7 @@
 
 Asisten dokumen AI untuk kantor dan klinik. Staf cukup bertanya dengan bahasa sehari-hari ("saya tertusuk jarum bekas pasien, harus ngapain?"), Telusur mencari pasal yang relevan di SOP dan kebijakan internal, lalu menjawab **hanya dari isi dokumen** lengkap dengan nomor sumber. Klik nomornya, pasal aslinya terbuka di samping dengan sorotan.
 
-**Demo live: https://telusur.vercel.app**
+**Demo live: https://telusur-ai.vercel.app**
 
 ![Telusur: jawaban berkutipan di tengah, pasal aslinya tersorot di kanan](docs/screenshots/01_jawaban.png)
 
