@@ -13,7 +13,7 @@ const serif = localFont({
   display: "swap",
 });
 
-const url = process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL ? "https://telusur-ai.vercel.app" : "http://localhost:3000");
+const url = process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL ? "https://telusur.adfastones.com" : "http://localhost:3000");
 const title = "Telusur · AI document assistant with sources";
 const description =
   "Tanya SOP dan kebijakan kantor, dapat jawaban beserta pasal sumbernya. Demo asisten dokumen AI untuk klinik fiktif Klinik Arunika, bisa juga membaca PDF Anda sendiri. Ask your SOPs, get answers with the exact clause they came from.";
