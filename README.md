@@ -139,4 +139,4 @@ Untuk ratusan dokumen, langkah 1 bisa diganti dengan pipeline yang memotong PDF 
 
 ## Lisensi
 
-[MIT](LICENSE)
+Hak cipta dilindungi, bukan open source. Lihat [LICENSE](LICENSE).
